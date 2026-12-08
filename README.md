@@ -1,5 +1,7 @@
-## About Me
+👨‍💻 I'm a Compiler Researcher and Engineer, working on RISC-V at Qualcomm.
 
-👨‍💻 I'm a Compiler Engineer, working on LLVM-based Toolchains for RISC-V and other embedded platforms, at Qualcomm. In the past I have worked on toolchains for Arm and AArch64.
+⚙️ I am a Maintainer of the [LLVM](https://github.com/llvm/llvm-project) RISC-V Backend.
 
-🤔 I used to be a programming languages researcher. I worked on Checked C and Idris, as well as other projects and [publications](https://lenary.co.uk/publications/).
+🍟 I am currently the Chair of the [RISC-V International](https://riscv.org) Toolchains SIG, and participate in several <abbr title="Special Interest Groups">SIGs</abbr> and <abbr title="Task Groups">TGs</abbr> within RISC-V and [RISE](https://riseproject.dev).
+
+👨‍🏫 I used work on Checked C and Idris, as well as other research projects and [publications](https://lenary.co.uk/publications/).
